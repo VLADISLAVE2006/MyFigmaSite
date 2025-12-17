@@ -38,7 +38,7 @@ nav a {
 }
 
 .background {
-    background-image: url("./BG.png");
+    background-image: url("./image/BG.png");
     background-repeat: no-repeat;
     background-position: center center;
     background-attachment: fixed;
