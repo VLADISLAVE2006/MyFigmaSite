@@ -1,0 +1,262 @@
+.logo {
+    font-size: 24px;
+    color: #01996D;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid black;
+    padding: 0 100px;
+}
+
+nav {
+    display: flex;
+    gap: 80px;
+    position: relative;
+    right: 50px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #292929;
+}
+
+.reg a {
+    text-decoration: none;
+    color: #292929;
+}
+
+.reg button {
+    height: 52px;
+    width: 184px;
+    background-color: #01996D;
+    border: 1px solid #01996D;
+    border-radius: 5px;
+    color: white;
+}
+
+.background {
+    background-image: url("./BG.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 700px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    gap: 600px;
+    position: relative;
+    margin-top: 60px;
+}
+
+.info span {
+    position: relative;
+    left: 275px
+}
+
+.info h3 {
+    position: relative;
+    left: 275px;
+    font-size: 30px;
+    color: #01996D;
+}
+
+.info p {
+    text-align: left;
+    position: relative;
+    top: 50px;
+    right: 120px;
+}
+
+.card {
+    display: table-cell;
+    text-align: left;
+}
+
+.im1 {
+    position: relative;
+    top: 48px;
+}
+
+.im3 {
+    position: relative;
+    top: 40px;
+}
+
+.im5 {
+    position: relative;
+    top: 55px;
+}
+
+h4 {
+    position: relative;
+    left: 100px;
+}
+
+.card-2 {
+    position: relative;
+    top: 250px;
+}
+
+.card-3 {
+    position: relative;
+    bottom: 20px;
+}
+
+.video {
+    background-color: #245852;
+    position: relative;
+    top: 250px;
+    height: 700px;
+}
+
+.video-info {
+    position: absolute;
+    top: 30%;
+    left: 15%;
+    color: #FFFFFF;
+}
+
+.video-content {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+}
+
+.video-content video {
+    border-radius: 5px;
+    border: 0px;
+}
+
+.video-info h3 {
+    text-align: left;
+    font-size: 40px;
+    width: 350px;
+}
+
+.video-info p {
+    font-size: 20px;
+}
+
+.video-info button {
+    height: 60px;
+    width: 200px;
+    font-size: 15px;
+    background-color: #01996D;
+    border: 1px solid #01996D;
+    color: #FFFFFF;
+}
+
+.product {
+    position: relative;
+    top: 770px;
+}
+
+.photo img {
+    width: 550px;
+    height: 500px;
+    position: relative;
+    left: 200px;
+}
+
+.portfolio img {
+    height: 50px;
+    width: 50px;
+    border-radius: 30px;
+    position: absolute;
+    left: 125px;
+}
+
+.portfolio h3 {
+    position: relative;
+    left: 115px;
+    bottom: -55px;
+    padding-bottom: 70px;
+}
+
+.portfolio h2 {
+    position: relative;
+    left: 45px;
+}
+
+.portfolio ul {
+    position: relative;
+    left: 25px;
+}
+
+.small-photo {
+    background-color: #FFFFFF;
+    border: 0.25px solid black;
+    border-radius: 5px;
+    height: 300px;
+    width: 300px;
+    position: relative;
+    bottom: 200px;
+    left: 80px;
+}
+
+.small-photo p {
+    display: flex;
+    justify-content: center;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.about {
+    position: relative;
+    left: 800px;
+    bottom: 820px;
+}
+
+.find h2 {
+    width: 400px;
+    color: #01996D;
+    font-size: 40px;
+}
+
+.find p {
+    width: 320px;
+}
+
+.about button {
+    height: 52px;
+    width: 184px;
+    background-color: #01996D;
+    color: #FFFFFF;
+    border-radius: 5px;
+    border: 0px;
+}
+
+footer {
+    position: relative;
+    top: 1000px;
+    background-color: #01996D;
+}
+
+.Alivio {
+    height: 500px;
+    width: 100px;
+}
+
+.Alivio h3 {
+    position: relative;
+    left: 300px;
+    bottom: -100px;
+    color: #FFFFFF;
+}
+
+.links {
+    position: relative;
+    left: 300px;
+    bottom: -100px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
